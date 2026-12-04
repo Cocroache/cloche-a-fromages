@@ -1,0 +1,130 @@
+/* ===== Variables & typographie ===== */
+:root {
+  --color-cream: #fbf4e4;
+  --color-paper: #fffaf0;
+  --color-ink: #2b2118;
+  --color-muted: #6b5a49;
+  --color-saffron: #e0a526;
+  --color-rind: #8a5a2b;
+  --color-blue: #3d5a73;
+  --color-line: #e8dcc2;
+
+  --font-title: Georgia, "Times New Roman", serif;
+  --font-text: "Segoe UI", Helvetica, Arial, sans-serif;
+
+  --radius: 0.8rem;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-text);
+  font-size: 1.05rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-title);
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--color-saffron);
+  outline-offset: 3px;
+}
+
+/* ===== Boutons ===== */
+.button {
+  display: inline-block;
+  padding: 0.9rem 1.6rem;
+  border-radius: 5rem;
+  background-color: var(--color-ink);
+  color: var(--color-cream);
+  font-weight: bold;
+  text-align: center;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: var(--color-rind);
+}
+
+.button-outline {
+  display: inline-block;
+  padding: 0.5rem 1.1rem;
+  border: 2px solid var(--color-ink);
+  border-radius: 5rem;
+  font-weight: bold;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.button-outline:hover {
+  background-color: var(--color-ink);
+  color: var(--color-cream);
+}
+
+/* ===== Étiquettes (caractéristiques, disponibilité) ===== */
+.tag {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border-radius: 5rem;
+  background-color: var(--color-saffron);
+  color: var(--color-ink);
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.tag-unavailable {
+  background-color: var(--color-line);
+  color: var(--color-muted);
+}
+
+/* ===== Cartes fromage (accueil + catalogue) ===== */
+.cheese-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgba(43, 33, 24, 0.08);
+}
+
+.cheese-card img {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+}
+
+.cheese-card div {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 0.4rem;
+  padding: 1.2rem;
+}
+
+.cheese-card p {
+  color: var(--color-muted);
+}
+
+.cheese-card .button-outline {
+  align-self: flex-start;
+  margin-top: auto;
+}

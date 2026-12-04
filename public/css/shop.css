@@ -1,0 +1,44 @@
+/* ===== Page boutique ===== */
+#shop-intro {
+  max-width: 48rem;
+}
+
+#shop-intro p,
+.shop-columns p {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.shop-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 2.5rem;
+  margin: 4rem 0;
+}
+
+.shop-columns section {
+  margin-top: 0;
+  padding: 2rem;
+  background-color: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+}
+
+#access address {
+  margin-top: 1rem;
+  font-style: normal;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* Emplacement de la carte (bonus Leaflet) */
+#map {
+  display: grid;
+  place-items: center;
+  height: 18rem;
+  margin-top: 1.5rem;
+  background-color: var(--color-line);
+  border-radius: var(--radius);
+  color: var(--color-muted);
+}

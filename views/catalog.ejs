@@ -1,0 +1,44 @@
+ <%- include('partials/header.ejs') %>
+    <section id="catalog">
+      <h1>Nos fromages</h1>
+      <p>12 fromages disponibles en boutique</p>
+
+      <!-- Exemple : une carte par fromage disponible -->
+      <ul>
+        <li>
+          <article class="cheese-card">
+            <img src="/images/fromages/CLF007.svg" alt="Beaufort">
+            <div>
+              <h2>Beaufort</h2>
+              <p>Savoie</p>
+              <p>36,20 €/kg</p>
+              <a class="button-outline" href="/fromages/7">Voir la fiche</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="cheese-card">
+            <img src="/images/fromages/CLF009.svg" alt="Bleu d'Auvergne">
+            <div>
+              <h2>Bleu d'Auvergne</h2>
+              <p>Auvergne</p>
+              <p>18,90 €/kg</p>
+              <a class="button-outline" href="/fromages/9">Voir la fiche</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="cheese-card">
+            <img src="/images/fromages/CLF010.svg" alt="Brie de Meaux">
+            <div>
+              <h2>Brie de Meaux</h2>
+              <p>Île-de-France</p>
+              <p>23,80 €/kg</p>
+              <a class="button-outline" href="/fromages/10">Voir la fiche</a>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+ <%- include('partials/footer.ejs') %>

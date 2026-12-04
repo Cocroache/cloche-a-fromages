@@ -1,0 +1,52 @@
+ <%- include('partials/header.ejs') %>
+
+    <section id="about">
+      <div>
+        <h1>Le meilleur des fromages de France, affinés à Bourg-la-Tomme</h1>
+        <p>La Cloche à Fromages est une fromagerie artisanale tenue par Margot et Louise Tomme. Nous sélectionnons nos fromages directement chez les producteurs, puis nous les affinons dans notre cave, au cœur de la vieille ville.</p>
+        <a class="button" href="/fromages">Découvrir nos fromages</a>
+      </div>
+      <img src="/images/about.svg" alt="Plateau de fromages de la boutique">
+    </section>
+
+    <section id="latest-products">
+      <h2>Nouveautés</h2>
+      <!-- Exemple : cette carte est répétée 3 fois -->
+      <ul>
+        <li>
+          <article class="cheese-card">
+            <img src="/images/fromages/CLF012.svg" alt="Brocciu">
+            <div>
+              <h3>Brocciu</h3>
+              <p>Corse</p>
+              <p>17,60 €/kg</p>
+              <a class="button-outline" href="/fromages/12">Voir la fiche</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="cheese-card">
+            <img src="/images/fromages/CLF011.svg" alt="Crottin de Chavignol">
+            <div>
+              <h3>Crottin de Chavignol</h3>
+              <p>Centre-Val de Loire</p>
+              <p>39,50 €/kg</p>
+              <a class="button-outline" href="/fromages/11">Voir la fiche</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="cheese-card">
+            <img src="/images/fromages/CLF010.svg" alt="Brie de Meaux">
+            <div>
+              <h3>Brie de Meaux</h3>
+              <p>Île-de-France</p>
+              <p>23,80 €/kg</p>
+              <a class="button-outline" href="/fromages/10">Voir la fiche</a>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+ <%- include('partials/footer.ejs') %>

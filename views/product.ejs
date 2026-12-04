@@ -1,0 +1,39 @@
+ <%- include('partials/header.ejs') %>
+    <section id="product">
+      <img src="/images/fromages/CLF001.svg" alt="Comté 24 mois">
+
+      <div>
+        <h1>Comté 24 mois</h1>
+        <p class="description">Pâte pressée cuite affinée deux ans, aux notes de noisette et de beurre roussi.</p>
+
+        <dl>
+          <dt>Référence</dt>
+          <dd>CLF001</dd>
+
+          <dt>Région</dt>
+          <dd>Franche-Comté</dd>
+
+          <dt>Lait</dt>
+          <dd>Vache</dd>
+
+          <dt>Prix</dt>
+          <dd>34,90 €/kg</dd>
+
+          <dt>Caractéristiques</dt>
+          <dd>
+            <span class="tag">Fruité</span>
+            <span class="tag">Lait cru</span>
+          </dd>
+
+          <dt>Disponibilité</dt>
+          <dd>
+            <span class="tag">En boutique</span>
+            <!-- Si indisponible : <span class="tag tag-unavailable">Indisponible</span> -->
+          </dd>
+        </dl>
+
+        <a class="button-outline" href="/fromages">Retour aux fromages</a>
+      </div>
+    </section>
+
+ <%- include('partials/footer.ejs') %>
