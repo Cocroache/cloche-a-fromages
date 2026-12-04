@@ -1,0 +1,215 @@
+{
+  "regions": [
+    "Franche-Comté",
+    "Normandie",
+    "Occitanie",
+    "Savoie",
+    "Auvergne",
+    "Île-de-France",
+    "Centre-Val de Loire",
+    "Corse",
+    "Hauts-de-France",
+    "Bourgogne"
+  ],
+  "characteristics": [
+    "Fruité",
+    "Lait cru",
+    "Crémeux",
+    "Doux",
+    "Croûte fleurie",
+    "Corsé",
+    "Persillé"
+  ],
+  "cheeses": [
+    {
+      "name": "Comté 24 mois",
+      "description": "Pâte pressée cuite affinée deux ans, aux notes de noisette et de beurre roussi.",
+      "reference": "CLF001",
+      "milk": "Vache",
+      "price": "34.90",
+      "isAvailable": true,
+      "region": "Franche-Comté",
+      "characteristics": [
+        "Fruité",
+        "Lait cru"
+      ]
+    },
+    {
+      "name": "Mont d'Or",
+      "description": "Fromage de saison cerclé d'épicéa, à la pâte coulante qui se déguste à la cuillère.",
+      "reference": "CLF002",
+      "milk": "Vache",
+      "price": "27.50",
+      "isAvailable": true,
+      "region": "Franche-Comté",
+      "characteristics": [
+        "Crémeux",
+        "Doux"
+      ]
+    },
+    {
+      "name": "Camembert de Normandie",
+      "description": "Croûte blanche duveteuse et cœur fondant aux arômes de champignon frais.",
+      "reference": "CLF003",
+      "milk": "Vache",
+      "price": "19.80",
+      "isAvailable": true,
+      "region": "Normandie",
+      "characteristics": [
+        "Croûte fleurie",
+        "Lait cru"
+      ]
+    },
+    {
+      "name": "Livarot",
+      "description": "Pâte souple cerclée de joncs, au caractère affirmé et à la croûte lavée orangée.",
+      "reference": "CLF004",
+      "milk": "Vache",
+      "price": "22.40",
+      "isAvailable": true,
+      "region": "Normandie",
+      "characteristics": [
+        "Corsé"
+      ]
+    },
+    {
+      "name": "Roquefort",
+      "description": "Bleu de brebis affiné dans les caves naturelles, puissant et légèrement salé.",
+      "reference": "CLF005",
+      "milk": "Brebis",
+      "price": "31.60",
+      "isAvailable": true,
+      "region": "Occitanie",
+      "characteristics": [
+        "Persillé",
+        "Corsé"
+      ]
+    },
+    {
+      "name": "Reblochon de Savoie",
+      "description": "Pâte onctueuse au goût de crème et de noisette, indispensable à la tartiflette.",
+      "reference": "CLF006",
+      "milk": "Vache",
+      "price": "21.90",
+      "isAvailable": true,
+      "region": "Savoie",
+      "characteristics": [
+        "Crémeux",
+        "Lait cru"
+      ]
+    },
+    {
+      "name": "Beaufort",
+      "description": "Prince des gruyères, à la pâte ferme et aux arômes de fleurs d'alpage.",
+      "reference": "CLF007",
+      "milk": "Vache",
+      "price": "36.20",
+      "isAvailable": true,
+      "region": "Savoie",
+      "characteristics": [
+        "Fruité"
+      ]
+    },
+    {
+      "name": "Saint-Nectaire",
+      "description": "Pâte souple et crémeuse aux notes de sous-bois et de lait frais.",
+      "reference": "CLF008",
+      "milk": "Vache",
+      "price": "20.70",
+      "isAvailable": true,
+      "region": "Auvergne",
+      "characteristics": [
+        "Doux",
+        "Lait cru"
+      ]
+    },
+    {
+      "name": "Bleu d'Auvergne",
+      "description": "Bleu de vache doux et fondant, aux veines régulières et au goût franc.",
+      "reference": "CLF009",
+      "milk": "Vache",
+      "price": "18.90",
+      "isAvailable": true,
+      "region": "Auvergne",
+      "characteristics": [
+        "Persillé"
+      ]
+    },
+    {
+      "name": "Brie de Meaux",
+      "description": "Grande meule à croûte fleurie, à la pâte crémeuse et au goût de noisette.",
+      "reference": "CLF010",
+      "milk": "Vache",
+      "price": "23.80",
+      "isAvailable": true,
+      "region": "Île-de-France",
+      "characteristics": [
+        "Croûte fleurie",
+        "Crémeux"
+      ]
+    },
+    {
+      "name": "Crottin de Chavignol",
+      "description": "Petit chèvre à la pâte dense qui gagne en caractère au fil de l'affinage.",
+      "reference": "CLF011",
+      "milk": "Chèvre",
+      "price": "39.50",
+      "isAvailable": true,
+      "region": "Centre-Val de Loire",
+      "characteristics": [
+        "Doux"
+      ]
+    },
+    {
+      "name": "Brocciu",
+      "description": "Fromage frais de brebis, léger et délicat, à déguster nature ou en cuisine.",
+      "reference": "CLF012",
+      "milk": "Brebis",
+      "price": "17.60",
+      "isAvailable": true,
+      "region": "Corse",
+      "characteristics": [
+        "Doux",
+        "Crémeux"
+      ]
+    },
+    {
+      "name": "Maroilles",
+      "description": "Pâte molle à croûte lavée, au parfum intense et à la saveur plus douce qu'on ne le croit.",
+      "reference": "CLF013",
+      "milk": "Vache",
+      "price": "20.30",
+      "isAvailable": false,
+      "region": "Hauts-de-France",
+      "characteristics": [
+        "Corsé"
+      ]
+    },
+    {
+      "name": "Époisses",
+      "description": "Croûte lavée au marc de Bourgogne, pâte fondante au goût puissant.",
+      "reference": "CLF014",
+      "milk": "Vache",
+      "price": "33.40",
+      "isAvailable": false,
+      "region": "Bourgogne",
+      "characteristics": [
+        "Corsé",
+        "Crémeux"
+      ]
+    },
+    {
+      "name": "Valençay",
+      "description": "Pyramide tronquée cendrée, à la pâte fine et légèrement acidulée.",
+      "reference": "CLF015",
+      "milk": "Chèvre",
+      "price": "37.80",
+      "isAvailable": false,
+      "region": "Centre-Val de Loire",
+      "characteristics": [
+        "Doux",
+        "Lait cru"
+      ]
+    }
+  ]
+}

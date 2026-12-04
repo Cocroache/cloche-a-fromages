@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="La Cloche à Fromages, fromagerie artisanale de Bourg-la-Tomme : fromages affinés de toutes les régions de France.">
+
+  <title>La Cloche à Fromages - Accueil</title>
+
+  <!-- Styles communs -->
+  <link rel="stylesheet" href="/css/reset.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/layout.css">
+
+  <!-- Style de la page -->
+  <link rel="stylesheet" href="/css/home.css">
+
+  <!-- Script commun -->
+  <script defer src="/js/header.js"></script>
+</head>
+
+<body>
+  <!-- ===== Début du header (à mettre en partial) ===== -->
+  <header>
+    <a href="/">
+      <img src="/images/logo.svg" alt="">
+      La Cloche à Fromages
+    </a>
+
+    <nav id="menu-navbar" aria-label="Navigation principale">
+      <button id="menu-button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+
+      <ul>
+        <li><a href="/">Accueil</a></li>
+        <li><a href="/fromages">Nos fromages</a></li>
+        <li><a href="/boutique">La boutique</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+  <!-- ===== Fin du header ===== -->
+
+    <section id="about">
+      <div>
+        <h1>Le meilleur des fromages de France, affinés à Bourg-la-Tomme</h1>
+        <p>La Cloche à Fromages est une fromagerie artisanale tenue par Margot et Louise Tomme. Nous sélectionnons nos fromages directement chez les producteurs, puis nous les affinons dans notre cave, au cœur de la vieille ville.</p>
+        <a class="button" href="/fromages">Découvrir nos fromages</a>
+      </div>
+      <img src="/images/about.svg" alt="Plateau de fromages de la boutique">
+    </section>
+
+    <section id="latest-products">
+      <h2>Nouveautés</h2>
+      <!-- Exemple : cette carte est répétée 3 fois -->
+      <ul>
+        <li>
+          <article class="cheese-card">
+            <img src="/images/fromages/CLF012.svg" alt="Brocciu">
+            <div>
+              <h3>Brocciu</h3>
+              <p>Corse</p>
+              <p>17,60 €/kg</p>
+              <a class="button-outline" href="/fromages/12">Voir la fiche</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="cheese-card">
+            <img src="/images/fromages/CLF011.svg" alt="Crottin de Chavignol">
+            <div>
+              <h3>Crottin de Chavignol</h3>
+              <p>Centre-Val de Loire</p>
+              <p>39,50 €/kg</p>
+              <a class="button-outline" href="/fromages/11">Voir la fiche</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="cheese-card">
+            <img src="/images/fromages/CLF010.svg" alt="Brie de Meaux">
+            <div>
+              <h3>Brie de Meaux</h3>
+              <p>Île-de-France</p>
+              <p>23,80 €/kg</p>
+              <a class="button-outline" href="/fromages/10">Voir la fiche</a>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+  <!-- ===== Début du footer (à mettre en partial) ===== -->
+  </main>
+
+  <footer>
+    <p>La Cloche à Fromages · 12 place du Marché, Bourg-la-Tomme</p>
+    <p>Du mardi au samedi, 9 h – 19 h</p>
+  </footer>
+</body>
+
+</html>
+<!-- ===== Fin du footer ===== -->

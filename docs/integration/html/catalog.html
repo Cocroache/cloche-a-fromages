@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="La Cloche à Fromages, fromagerie artisanale de Bourg-la-Tomme : fromages affinés de toutes les régions de France.">
+
+  <title>La Cloche à Fromages - Nos fromages</title>
+
+  <!-- Styles communs -->
+  <link rel="stylesheet" href="/css/reset.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/layout.css">
+
+  <!-- Style de la page -->
+  <link rel="stylesheet" href="/css/catalog.css">
+
+  <!-- Script commun -->
+  <script defer src="/js/header.js"></script>
+</head>
+
+<body>
+  <!-- ===== Début du header (à mettre en partial) ===== -->
+  <header>
+    <a href="/">
+      <img src="/images/logo.svg" alt="">
+      La Cloche à Fromages
+    </a>
+
+    <nav id="menu-navbar" aria-label="Navigation principale">
+      <button id="menu-button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+
+      <ul>
+        <li><a href="/">Accueil</a></li>
+        <li><a href="/fromages">Nos fromages</a></li>
+        <li><a href="/boutique">La boutique</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+  <!-- ===== Fin du header ===== -->
+
+    <section id="catalog">
+      <h1>Nos fromages</h1>
+      <p>12 fromages disponibles en boutique</p>
+
+      <!-- Exemple : une carte par fromage disponible -->
+      <ul>
+        <li>
+          <article class="cheese-card">
+            <img src="/images/fromages/CLF007.svg" alt="Beaufort">
+            <div>
+              <h2>Beaufort</h2>
+              <p>Savoie</p>
+              <p>36,20 €/kg</p>
+              <a class="button-outline" href="/fromages/7">Voir la fiche</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="cheese-card">
+            <img src="/images/fromages/CLF009.svg" alt="Bleu d'Auvergne">
+            <div>
+              <h2>Bleu d'Auvergne</h2>
+              <p>Auvergne</p>
+              <p>18,90 €/kg</p>
+              <a class="button-outline" href="/fromages/9">Voir la fiche</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="cheese-card">
+            <img src="/images/fromages/CLF010.svg" alt="Brie de Meaux">
+            <div>
+              <h2>Brie de Meaux</h2>
+              <p>Île-de-France</p>
+              <p>23,80 €/kg</p>
+              <a class="button-outline" href="/fromages/10">Voir la fiche</a>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+  <!-- ===== Début du footer (à mettre en partial) ===== -->
+  </main>
+
+  <footer>
+    <p>La Cloche à Fromages · 12 place du Marché, Bourg-la-Tomme</p>
+    <p>Du mardi au samedi, 9 h – 19 h</p>
+  </footer>
+</body>
+
+</html>
+<!-- ===== Fin du footer ===== -->
