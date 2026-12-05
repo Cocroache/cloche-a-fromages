@@ -10,3 +10,5 @@ Characteristic.init(
     {sequelize, tableName: 'characteristic'}
 
 );
+
+export default Characteristic
