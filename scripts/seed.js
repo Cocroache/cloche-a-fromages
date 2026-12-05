@@ -9,12 +9,12 @@ try{
     console.log(data.regions);
 
     const regionsData = data.regions
-console.log(regionsData);
+    const regions = regionsData.map((regions) => ({ nom: regions }));
+    const region = await Region.bulkCreate(regions);
 
-const regions = regionsData.map((regions) => ({ nom: regions }));
-console.log(regions);
-
-const region = await Region.bulkCreate(regions);
+    const caracteristiquesData = data.characteristics
+    const characteristics = caracteristiquesData.map((characteristics) => ({libelle: characteristics}));
+    const characteristic = await Characteristic.bulkCreate(characteristics);
 
     console.log('Base remise à zéro');
     
