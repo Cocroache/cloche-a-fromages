@@ -1,7 +1,17 @@
 import { Model, DataTypes } from "sequelize";
 import {sequelize} from "./sequelize-client.js";
 
-class Cheese extends Model {}
+class Cheese extends Model {
+
+  static async ___() {
+    return this.findAll({
+      where: { disponible: true },
+      order: [['nom', 'ASC']],
+      include: 'region',
+    });
+  }
+
+}
 
 Cheese.init(
     {
