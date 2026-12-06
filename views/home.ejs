@@ -11,42 +11,22 @@
 
     <section id="latest-products">
       <h2>Nouveautés</h2>
-      <!-- Exemple : cette carte est répétée 3 fois -->
+     
       <ul>
-        <li>
-          <article class="cheese-card">
-            <img src="/images/fromages/CLF012.svg" alt="Brocciu">
-            <div>
-              <h3>Brocciu</h3>
-              <p>Corse</p>
-              <p>17,60 €/kg</p>
-              <a class="button-outline" href="/fromages/12">Voir la fiche</a>
-            </div>
-          </article>
-        </li>
-        <li>
-          <article class="cheese-card">
-            <img src="/images/fromages/CLF011.svg" alt="Crottin de Chavignol">
-            <div>
-              <h3>Crottin de Chavignol</h3>
-              <p>Centre-Val de Loire</p>
-              <p>39,50 €/kg</p>
-              <a class="button-outline" href="/fromages/11">Voir la fiche</a>
-            </div>
-          </article>
-        </li>
-        <li>
-          <article class="cheese-card">
-            <img src="/images/fromages/CLF010.svg" alt="Brie de Meaux">
-            <div>
-              <h3>Brie de Meaux</h3>
-              <p>Île-de-France</p>
-              <p>23,80 €/kg</p>
-              <a class="button-outline" href="/fromages/10">Voir la fiche</a>
-            </div>
-          </article>
-        </li>
-      </ul>
+  <% for (const cheese of cheeses ) { %>
+    <li>
+      <article class="cheese-card">
+        <img src="/images/fromages/<%= cheese.reference %>.svg" alt="<%= cheese.nom %>">
+        <div>
+          <h3><%= cheese.nom %></h3>
+          <p><%= cheese.region.nom %></p>
+          <p><%= cheese.prixFormate %>/kg</p>
+          <a class="button-outline" href="/fromages/<%= cheese.id %>">Voir la fiche</a>
+        </div>
+      </article>
+    </li>
+  <% } %>
+</ul>
     </section>
 
  <%- include('partials/footer.ejs') %>

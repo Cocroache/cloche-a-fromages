@@ -1,15 +1,30 @@
-import { Model, DataTypes } from "sequelize";
+import { Model, DataTypes, where } from "sequelize";
 import {sequelize} from "./sequelize-client.js";
 
 class Cheese extends Model {
 
-  static async ___() {
+  static async findAvailable() {
     return this.findAll({
       where: { disponible: true },
       order: [['nom', 'ASC']],
       include: 'region',
     });
   }
+
+  static async findLatest(n){
+    return this.findAll({
+        where: { disponible: true},
+        order: [['createdAt','DESC']],
+        limit: n, 
+        include: 'region',
+    });
+  }
+
+  get prixFormate() {
+    const prixNombre = Number(this.prix);
+    return new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR' }).format(prixNombre); 
+  }
+
 
 }
 
