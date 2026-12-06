@@ -22,7 +22,7 @@ Site vitrine d'une fromagerie artisanale : page d'accueil avec les nouveautés, 
 ### 1. Cloner le dépôt
  
 ```bash
-git clone <url-du-depot>
+git clone git@github.com:Cocroache/cloche-a-fromages.git
 cd cloche-a-fromages
 ```
  
