@@ -1,35 +1,39 @@
  <%- include('partials/header.ejs') %>
     <section id="product">
-      <img src="/images/fromages/CLF001.svg" alt="Comté 24 mois">
+      <img src="/images/fromages/<%= cheese.reference %>.svg" alt="<%= cheese.nom %>">
 
       <div>
-        <h1>Comté 24 mois</h1>
-        <p class="description">Pâte pressée cuite affinée deux ans, aux notes de noisette et de beurre roussi.</p>
+        <h1><%= cheese.nom %></h1>
+        <p class="description"><%= cheese.description %></p>
 
         <dl>
           <dt>Référence</dt>
-          <dd>CLF001</dd>
+          <dd><%= cheese.reference %></dd>
 
           <dt>Région</dt>
-          <dd>Franche-Comté</dd>
+          <dd><%= cheese.region.nom %></dd>
 
           <dt>Lait</dt>
-          <dd>Vache</dd>
+          <dd><%= cheese.lait %></dd>
 
           <dt>Prix</dt>
-          <dd>34,90 €/kg</dd>
+          <dd><%= cheese.prixFormate %>/kg</dd>
 
           <dt>Caractéristiques</dt>
           <dd>
-            <span class="tag">Fruité</span>
-            <span class="tag">Lait cru</span>
-          </dd>
+  <% for (const c of cheese.characteristics ) { %>
+    <span class="tag"><%= c.libelle %></span>
+  <% } %>
+</dd>
 
           <dt>Disponibilité</dt>
           <dd>
-            <span class="tag">En boutique</span>
-            <!-- Si indisponible : <span class="tag tag-unavailable">Indisponible</span> -->
-          </dd>
+  <% if (cheese.disponible) { %>
+    <span class="tag">En boutique</span>
+  <% } else { %>
+    <span class="tag tag-unavailable">Indisponible</span>
+  <% } %>
+</dd>
         </dl>
 
         <a class="button-outline" href="/fromages">Retour aux fromages</a>
